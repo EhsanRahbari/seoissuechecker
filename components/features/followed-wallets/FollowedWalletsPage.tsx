@@ -16,7 +16,7 @@ import { Card } from "@/components/ui/card";
 import Link from "next/link";
 import TrackedWalletsSection from "../homepage/followed-wallets/FollowedWalletsSection";
 import HowToUse from "./HowToUse";
-import HiddenElementForSeo from "@/components/common/HiddenElementForSeo";
+import HiddenElementForSeo from "@/components/common/DescriptionViewer";
 import TrackedWalletsHiddenContentForSeo from "./TrackedWalletsHiddenContentForSeo";
 
 function FollowedWalletsPage() {

@@ -1,4 +1,4 @@
-import HiddenElementForSeo from "@/components/common/HiddenElementForSeo";
+import HiddenElementForSeo from "@/components/common/DescriptionViewer";
 import Link from "next/link";
 import React from "react";
 
